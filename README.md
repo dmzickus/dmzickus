@@ -6,7 +6,7 @@ CS student at **WPI** (class of 2028). Most of what I build runs in my apartment
 - 🖥️ **[homelab](https://github.com/dmzickus/homelab)**: Docker Compose configs and scripts for a self-hosted media, photo and music stack, Home Assistant, and an OPNsense/VLAN network
 - 🤖 **[homelab-ops](https://github.com/dmzickus/homelab-ops)**: an MCP server that lets Claude monitor and fix that homelab every morning, using typed and allowlisted actions instead of a root shell
 - 🔌 **[embedded-projects](https://github.com/dmzickus/embedded-projects)**: ESP32/ESP8266 firmware for my smart-home devices (MQTT, OTA updates, HA discovery)
-- 🏢 **[CS3733 team app](https://github.com/CS3733-TeamB-2026/teamB-protoype)**: an insurance content-management platform built by a 10-person agile team. I worked on semantic search (pgvector), the Prisma backend, Docker and AWS deployment
+- 🏢 **[CS3733 team app](https://github.com/schultzh06/insurance-cms-cs3733)**: an insurance content-management platform built by a 10-person agile team. I worked on semantic search (pgvector), the Prisma backend, Docker and AWS deployment
 - 🎮 **[WiiTanks](https://github.com/dmzickus/WiiTanks)**: a Wii Play *Tanks!* clone in C++ with raylib
 
 **Tools I reach for:** TypeScript · Python · C/C++ · Docker · Linux · PostgreSQL · Home Assistant · MQTT · ESP32
